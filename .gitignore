@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+node_modules/*
+
+# Production builds
+/build
+/dist
+
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs
+*.log
+
+# Cache directories
+.npm
+.cache/
+.parcel-cache/
+
+
+
+# Docker
+.dockerignore
