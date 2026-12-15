@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repository search</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Repository search</h1>
+    <p class="lede">Search public repositories on GitHub.</p>
+
+    <form id="form" novalidate>
+      <label for="q">Search term</label>
+      <div class="row">
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="for example: react" aria-describedby="q-error">
+        <button type="submit" class="primary">Search</button>
+      </div>
+      <p id="q-error" class="field-error" hidden></p>
+    </form>
+
+    <details class="demo">
+      <summary>See the loading, error and empty states</summary>
+      <p>Each button runs a real search and forces one state, so you can see it without editing any code.</p>
+      <div class="demo-buttons">
+        <button type="button" data-demo="loading">Show loading</button>
+        <button type="button" data-demo="error">Show error</button>
+        <button type="button" data-demo="empty">Show empty result</button>
+      </div>
+    </details>
+
+    <!-- Screen reader announcements for every state change -->
+    <p id="status" class="vh" role="status"></p>
+
+    <section id="view" aria-labelledby="view-title">
+      <h2 id="view-title" class="vh">Results</h2>
+      <div id="content"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
