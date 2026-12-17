@@ -3,6 +3,10 @@
 A view that searches public repositories through the GitHub Search API and lists the results.
 Built with React, TypeScript and Vite. No API key needed.
 
+## Preview
+
+![Public Repository Search Screenshot](public/Screenshot%20from%202026-12-17%2015-20-09.png)
+
 ## Run it
 
 ```bash
